@@ -1,185 +1,57 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abbas | Developer Portfolio</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: white;
-            line-height: 1.6;
-        }
-
-        header {
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #111827;
-        }
-
-        header h2 {
-            color: #38bdf8;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
-
-        .hero {
-            min-height: 75vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 30px 20px;
-        }
-
-        .hero h1 {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
-
-        .hero span {
-            color: #38bdf8;
-        }
-
-        .hero p {
-            color: #cbd5e1;
-            font-size: 18px;
-            max-width: 600px;
-        }
-
-        .btn {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 25px;
-            background: #0284c7;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-        }
-
-        section {
-            padding: 65px 8%;
-            text-align: center;
-        }
-
-        section h2 {
-            color: #38bdf8;
-            margin-bottom: 20px;
-            font-size: 30px;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 25px;
-            margin: 15px auto;
-            border-radius: 12px;
-            max-width: 650px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            background: #111827;
-            color: #cbd5e1;
-        }
-
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 32px;
-            }
-
-            nav a {
-                margin-left: 8px;
-                font-size: 13px;
-            }
-        }
-    </style>
-</head>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070914">
+<meta name="description" content="Muhammad Abbas Khan — Web Developer, Graphic Designer and Data Entry Professional.">
+<title>Muhammad Abbas Khan | Digital Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070914;--panel:#111a31;--line:rgba(143,169,255,.18);--text:#f4f7ff;--muted:#aab5ce;--cyan:#4ce8ff;--blue:#6c83ff;--purple:#b16cff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:86px}body{font-family:"DM Sans",sans-serif;color:var(--text);background:var(--bg);line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 12% 12%,#253b7a66,transparent 34%),radial-gradient(ellipse at 88% 40%,#075b7660,transparent 32%),radial-gradient(ellipse at 55% 100%,#5a247044,transparent 38%),#070914}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:linear-gradient(#8aa6ff22 1px,transparent 1px),linear-gradient(90deg,#8aa6ff22 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#000,transparent 85%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}header{position:fixed;inset:0 0 auto;z-index:20;background:#070914d9;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.45rem "Space Grotesk";letter-spacing:-1px}.brand b{color:var(--cyan);text-shadow:0 0 20px #4ce8ff88}.links{display:flex;gap:26px;color:#d4dcf0;font-weight:600}.links a:hover{color:var(--cyan)}.navbtn,.btn{padding:11px 18px;border-radius:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.25s}.navbtn,.primary{background:linear-gradient(110deg,var(--cyan),#9c9bff);color:#07101c;box-shadow:0 0 24px #4ce8ff2b}.btn{border:1px solid var(--line);background:#121b33;color:white}.btn:hover,.navbtn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #4ce8ff30}.primary{border:0}.menu{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:1.2rem}
+.hero{min-height:100vh;padding:140px 0 80px;display:flex;align-items:center}.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.tag{display:inline-block;padding:7px 13px;border-radius:99px;border:1px solid #4ce8ff55;background:#4ce8ff12;color:#b9f8ff;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.tag i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#56ffb1;box-shadow:0 0 12px #56ffb1;margin-right:8px}
+h1,h2,h3,.brand{font-family:"Space Grotesk"}h1{font-size:clamp(2.8rem,6.2vw,5.4rem);line-height:1.05;letter-spacing:-.06em;margin:23px 0}.grad{background:linear-gradient(100deg,#fff,#73f0ff 48%,#b49aff);background-clip:text;-webkit-background-clip:text;color:transparent}.lead{color:var(--muted);font-size:1.12rem;max-width:640px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:38px}.facts strong{display:block;font:700 1.1rem "Space Grotesk"}.facts span{font-size:.83rem;color:var(--muted)}
+.visual{height:460px;display:grid;place-items:center;position:relative;perspective:900px}.orbit{position:absolute;width:390px;height:390px;border:1px solid #69cfff44;border-radius:50%;transform:rotateX(67deg) rotateZ(-20deg);box-shadow:inset 0 0 40px #3aabff16,0 0 40px #3aabff16;animation:spin 20s linear infinite}.orbit:after{content:"";position:absolute;top:15%;right:10%;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}@keyframes spin{to{transform:rotateX(67deg) rotateZ(340deg)}}
+.portraitCard{width:300px;height:365px;padding:10px;border-radius:27px;background:linear-gradient(145deg,var(--cyan),var(--purple),#ffffff33);box-shadow:0 28px 80px #315dff45;transform:rotateY(-8deg);animation:float 6s ease-in-out infinite}.portraitCard img{width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:19px;display:block}@keyframes float{50%{transform:translateY(-12px) rotateY(-3deg)}}.chip{position:absolute;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#101a32eF;box-shadow:0 14px 35px #0006;font-size:.83rem;font-weight:700}.chip.one{left:-5px;top:65px;color:#b9f8ff}.chip.two{right:-5px;bottom:65px;color:#d5c1ff}
+section{padding:95px 0}.sectionHead{text-align:center;max-width:700px;margin:0 auto 42px}.kicker{color:var(--cyan);font-size:.78rem;letter-spacing:.17em;font-weight:800}.sectionHead h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:10px 0}.sectionHead p,.muted{color:var(--muted)}.glass{background:linear-gradient(145deg,#172344d9,#0d1429e8);border:1px solid var(--line);border-radius:21px;box-shadow:0 22px 65px #0005;backdrop-filter:blur(12px)}
+.aboutGrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:22px}.aboutPhoto{min-height:330px;display:grid;place-items:center;overflow:hidden;padding:18px}.aboutPhoto img{width:210px;height:260px;object-fit:cover;border-radius:18px;border:2px solid #6beaff88;box-shadow:0 0 40px #4ce8ff35}.aboutText{padding:32px}.aboutText p{color:var(--muted);margin:12px 0}.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{font-size:.82rem;color:#c9f8ff;padding:6px 11px;border-radius:99px;border:1px solid #4ce8ff38;background:#4ce8ff0c}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;transition:.25s}.card:hover,.project:hover{transform:translateY(-7px);border-color:#4ce8ff77}.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#4ce8ff16;border:1px solid #4ce8ff35;color:var(--cyan);font-size:1.35rem;margin-bottom:16px}.card h3,.project h3{margin-bottom:7px}.card p,.project p{color:var(--muted);font-size:.94rem}
+.projects{background:linear-gradient(180deg,transparent,#536dff0b,transparent)}.project{overflow:hidden;transition:.25s}.projectArt{height:150px;display:grid;place-items:center;font-size:3rem;color:#9cf4ff;background:radial-gradient(circle,#4ce8ff32,transparent 65%),linear-gradient(135deg,#1c2a52,#10152b);border-bottom:1px solid var(--line)}.projectBody{padding:22px}.label{font-size:.74rem;letter-spacing:.13em;color:var(--cyan);font-weight:800}.project a{display:inline-block;margin-top:13px;color:#9cf4ff;font-weight:700}
+.contact{padding:42px;text-align:center;max-width:850px;margin:auto}.contact p{max-width:600px;margin:12px auto 23px;color:var(--muted)}.contactLinks{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px}.contactLinks a{border:1px solid var(--line);padding:8px 13px;border-radius:10px;color:#d6e4ff;font-size:.9rem}
+footer{padding:24px 0;text-align:center;border-top:1px solid var(--line);color:#8793b1;font-size:.88rem}.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.heroGrid{grid-template-columns:1fr;text-align:center}.lead{margin:auto}.actions,.facts{justify-content:center}.visual{height:420px}.aboutGrid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){nav{height:68px}.menu{display:block}.navbtn{display:none}.links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 5%;background:#080b19;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{padding-top:120px}.visual{height:370px}.orbit{width:300px;height:300px}.portraitCard{width:250px;height:310px}.chip.one{left:-3px}.chip.two{right:-3px}.grid{grid-template-columns:1fr}section{padding:75px 0}.aboutText,.contact{padding:25px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head>
 <body>
-
-    <header>
-        <h2>Abbas.dev</h2>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <div class="hero" id="home">
-        <h1>Hello, I'm <span>Abbas</span></h1>
-
-        <p>
-            Welcome to my personal portfolio.
-            I am passionate about web development
-            and creating modern websites.
-        </p>
-
-        <a href="#about" class="btn">Explore My Portfolio</a>
-    </div>
-
-    <section id="about">
-        <h2>About Me</h2>
-
-        <div class="card">
-            <p>
-                I am Abbas, an aspiring web developer.
-                I enjoy learning new technologies
-                and building creative projects.
-            </p>
-        </div>
-    </section>
-
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <div class="card">
-            <h3>HTML</h3>
-            <p>Building website structures.</p>
-        </div>
-
-        <div class="card">
-            <h3>CSS</h3>
-            <p>Designing beautiful websites.</p>
-        </div>
-
-        <div class="card">
-            <h3>JavaScript</h3>
-            <p>Making websites interactive.</p>
-        </div>
-    </section>
-
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <div class="card">
-            <p>You can contact me for projects and collaborations.</p>
-            <p>Email: Your-email@example.com</p>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2026 Abbas. All Rights Reserved.</p>
-    </footer>
-
-</body>
-</html>
+<header><nav class="wrap"><a class="brand" href="#home">ABBAS<b>.DEV</b></a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><a class="navbtn" href="#contact">Let's Connect ↗</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap heroGrid"><div><span class="tag"><i></i> Digital creative · Web developer</span><h1>Muhammad Abbas<br><span class="grad">Khan.</span></h1><p class="lead">Web Developer · Graphic Designer · Data Entry Professional. I bring ideas to life through thoughtful design, creative visuals and reliable digital work.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div><div class="facts"><div><strong>5+ years</strong><span>Graphic design & data entry</span></div><div><strong>3 languages</strong><span>Urdu · English · Arabic</span></div><div><strong>Riyadh</strong><span>Saudi Arabia</span></div></div></div><div class="visual"><div class="orbit"></div><div class="portraitCard"><img src="profile.jpg" alt="Muhammad Abbas Khan"></div><div class="chip one">✦ Creative Designer</div><div class="chip two">⌘ Web & Digital</div></div></div></section>
+<section id="about"><div class="wrap"><div class="sectionHead reveal"><span class="kicker">01 / PROFILE</span><h2>About <span class="grad">me.</span></h2><p>A creative and adaptable professional with a background in design, digital tasks and growing web development skills.</p></div><div class="aboutGrid reveal"><div class="aboutPhoto glass"><img src="profile.jpg" alt="Abbas profile portrait"></div><div class="aboutText glass"><h3 style="font-size:1.5rem">Muhammad Abbas Khan</h3><p>I am a hardworking and adaptable professional with experience in graphic design and data entry. My design work includes brochures, posters, logos, banners, social media graphics, infographics and vector artwork. I also have experience with document scanning and digital record preparation.</p><p>I am developing my path in web development and enjoy creating modern, responsive websites while continuing to strengthen my digital and creative skills.</p><div class="pills"><span class="pill">Creative thinking</span><span class="pill">Communication</span><span class="pill">Teamwork</span><span class="pill">Leadership</span><span class="pill">Problem-solving</span><span class="pill">Adaptability</span></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="sectionHead reveal"><span class="kicker">02 / WHAT I DO</span><h2>Skills & <span class="grad">capabilities.</span></h2><p>A combination of creative, administrative and web-focused skills.</p></div><div class="grid">
+<article class="card glass reveal"><div class="icon">⌘</div><h3>Web Development</h3><p>Building and publishing responsive web pages with HTML, CSS and JavaScript.</p></article>
+<article class="card glass reveal"><div class="icon">✧</div><h3>Graphic Design</h3><p>Brochures, posters, banners, logos, cover designs and vector artwork.</p></article>
+<article class="card glass reveal"><div class="icon">▤</div><h3>Social Media Design</h3><p>Creating social media graphics and visual content for communication and promotion.</p></article>
+<article class="card glass reveal"><div class="icon">⌕</div><h3>Infographics</h3><p>Presenting information through clear and engaging visual layouts.</p></article>
+<article class="card glass reveal"><div class="icon">⌨</div><h3>Data Entry</h3><p>Accurate data entry, document scanning and digital record preparation.</p></article>
+<article class="card glass reveal"><div class="icon">◈</div><h3>Professional Skills</h3><p>Communication, teamwork, leadership, creativity, problem-solving and adaptability.</p></article>
+</div></div></section>
+<section id="experience" class="projects"><div class="wrap"><div class="sectionHead reveal"><span class="kicker">03 / CAREER</span><h2>Work <span class="grad">experience.</span></h2><p>Professional experience listed in my CV.</p></div><div class="grid">
+<article class="card glass reveal" style="grid-column:span 2"><span class="label">MARCH 2015 — MAY 2020</span><h3 style="font-size:1.35rem;margin-top:8px">Graphic Designer & Data Entry Operator</h3><p><b>Islamabad, Pakistan</b></p><p style="margin-top:12px">Designed brochures, posters, banners, social media graphics, infographics, logos, vector artwork and cover designs. Prepared visual content, performed data entry, scanned documents and supported digital record preparation and day-to-day administrative tasks.</p></article>
+<article class="card glass reveal"><span class="label">EDUCATION · 2021</span><h3 style="font-size:1.25rem;margin-top:8px">Matriculation</h3><p><b>Global School System</b><br>Rawalpindi, Pakistan</p><p style="margin-top:12px">Secondary School Education · Completed 2021</p></article>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="sectionHead reveal"><span class="kicker">04 / PORTFOLIO</span><h2>Selected <span class="grad">work.</span></h2><p>A place to showcase real website, design and digital projects.</p></div><div class="grid">
+<article class="project glass reveal"><div class="projectArt">◉</div><div class="projectBody"><span class="label">WEB DEVELOPMENT</span><h3>Personal Portfolio</h3><p>A personal website presenting my profile, skills and digital work.</p><a href="https://amd955746-cpu.github.io/abbas-developer-portfolio/" target="_blank" rel="noopener">View live website ↗</a></div></article>
+<article class="project glass reveal"><div class="projectArt">✧</div><div class="projectBody"><span class="label">GRAPHIC DESIGN</span><h3>Creative Design Gallery</h3><p>Showcase brochures, posters, logos, banners and social media artwork here.</p><a href="mailto:amd955746@gmail.com">Request samples ↗</a></div></article>
+<article class="project glass reveal"><div class="projectArt">▤</div><div class="projectBody"><span class="label">DIGITAL WORK</span><h3>Data & Documents</h3><p>Highlight examples of data entry, document preparation and digital records.</p><a href="mailto:amd955746@gmail.com">Contact for details ↗</a></div></article>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact glass reveal"><span class="kicker">05 / SAY HELLO</span><h2>Let's create something <span class="grad">great.</span></h2><p>For web development, graphic design or digital work enquiries, feel free to contact me.</p><a class="btn primary" href="mailto:amd955746@gmail.com">Email Muhammad Abbas ↗</a><div class="contactLinks"><a href="mailto:amd955746@gmail.com">amd955746@gmail.com</a><a href="tel:+966542048238">+966 54 204 8238</a><a href="tel:+966566504591">+966 56 650 4591</a><a href="https://github.com/amd955746-cpu" target="_blank" rel="noopener">GitHub ↗</a></div><p style="font-size:.88rem;margin-top:22px">Riyadh, Saudi Arabia · Urdu (Native) · English (Intermediate) · Arabic (Basic)</p></div></div></section>
+</main><footer>© <span id="year"></span> Muhammad Abbas Khan · Digital Portfolio</footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script></body></html>
