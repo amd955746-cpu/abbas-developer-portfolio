@@ -16,10 +16,20 @@ section{padding:68px 0}.section-title{text-align:center;margin:0 0 34px}.section
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact a{color:#9fefff}.footer{text-align:center;padding:25px;border-top:1px solid var(--line);color:#92a8c8;font-size:12px}
 @media(max-width:850px){nav{display:none;position:absolute;top:72px;left:0;right:0;padding:20px 4%;background:#030817;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.hamb{display:block}.hero{min-height:auto;padding:35px 0 44px;grid-template-columns:1fr;gap:4px}.visual{height:390px}.hero h1{font-size:52px}.about,.lower,.contact{grid-template-columns:1fr}.skills{grid-template-columns:repeat(4,1fr)}section{padding:48px 0}}
 @media(max-width:480px){.hero{padding-top:27px}.hero h1{font-size:45px}.visual{height:350px}.portrait{width:220px;height:295px}.halo{width:310px;height:210px}.f1{left:0}.f2{right:0}.stats{gap:20px}.skills{grid-template-columns:repeat(4,1fr);gap:8px}.skill{padding:12px 4px}.skill strong{font-size:24px}.project-grid{gap:8px}.thumb{height:88px}.section-title h2{font-size:29px}}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 70px}
+.gallery-card{overflow:hidden;border:1px solid #16436d;border-radius:17px;background:linear-gradient(145deg,#0b1c3a,#050d20);box-shadow:0 12px 35px #001a3d66;transition:transform .25s,border-color .25s}
+.gallery-card:hover{transform:translateY(-6px);border-color:#00eaff}
+.gallery-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery-card div{padding:16px}
+.gallery-card h3{margin:0 0 7px;font-size:16px}
+.gallery-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+@media(max-width:850px){.gallery-grid{grid-template-columns:1fr;gap:15px}.gallery-card img{aspect-ratio:16/9}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">▲ ABBAS.<b>DEV</b></a><nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><div style="display:flex;gap:10px;align-items:center"><a class="navbtn primary" href="#contact">Let's Connect ↗</a><button class="hamb" id="hamb" aria-label="Open menu">☰</button></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home">▲ ABBAS.<b>DEV</b></a><nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><div style="display:flex;gap:10px;align-items:center"><a class="navbtn primary" href="#contact">Let's Connect ↗</a><button class="hamb" id="hamb" aria-label="Open menu">☰</button></div></div></header>
 <main>
 <section class="wrap hero" id="home"><div><div class="eyebrow"><i></i> DIGITAL CREATIVE · WEB DEVELOPER</div><h1>Muhammad<br>Abbas <span class="grad">Khan.</span></h1><p class="lead">Web Developer · Graphic Designer · Data Entry Professional. I bring ideas to life through thoughtful design, creative visuals and reliable digital work.</p><div class="actions"><a class="btn primary" href="Abbas-CV.pdf" download>↓ Download CV</a><a class="btn" href="#contact">Get in Touch →</a></div><div class="stats"><div><b>5+ Years</b><span>Experience</span></div><div><b>Creative Work</b><span>Design & digital services</span></div><div><b>3 Languages</b><span>Urdu · English · Arabic</span></div></div></div>
 <div class="visual"><div class="halo"></div><div class="portrait"><img src="profile.jpg" alt="Muhammad Abbas Khan"></div><div class="float f1">✦ Creative Designer</div><div class="float f2">✦ Web & Digital</div><div class="tech t1">Ps</div><div class="tech t2">5</div><div class="tech t3">CSS</div></div></section>
@@ -27,6 +37,17 @@ section{padding:68px 0}.section-title{text-align:center;margin:0 0 34px}.section
 <section class="wrap" id="skills"><div class="section-title"><small>What I work with</small><h2>My <span>Skills</span></h2></div><div class="skills"><div class="skill"><strong>5</strong><span>HTML</span></div><div class="skill"><strong>3</strong><span>CSS</span></div><div class="skill"><strong>JS</strong><span>JavaScript</span></div><div class="skill"><strong>✦</strong><span>Web Design</span></div><div class="skill"><strong>W</strong><span>WordPress</span></div><div class="skill"><strong>Ps</strong><span>Photoshop</span></div><div class="skill"><strong>Ai</strong><span>Illustrator</span></div></div></section>
 <section class="wrap" id="experience"><div class="lower"><div><div class="section-title" style="text-align:left"><small>Career journey</small><h2>Experience</h2></div><div class="panel timeline"><div class="job"><h3>Graphic Designer & Data Entry Operator</h3><small>March 2015 – May 2020 · Islamabad</small><p>Designed brochures, posters, banners, social media graphics, logos and vector artwork; handled data entry and document scanning.</p></div></div></div>
 <div id="projects"><div class="section-title" style="text-align:left"><small>Selected work</small><h2>My <span>Projects</span></h2></div><div class="project-grid"><article class="project"><div class="thumb">⌘</div><h3>Portfolio Website</h3><p>Personal responsive website</p></article><article class="project"><div class="thumb">▲</div><h3>Logo Designs</h3><p>Brand identity concepts</p></article><article class="project"><div class="thumb">▧</div><h3>Social Media</h3><p>Creative visual designs</p></article></div></div></div></section>
+
+<section class="wrap" id="gallery">
+  <div class="section-title"><small>DESIGN SHOWCASE</small><h2>Portfolio <span>Gallery</span></h2>
+  <p style="color:var(--muted);max-width:620px;margin:10px auto 0;line-height:1.7">A visual selection of web layouts, brand identity concepts and social media artwork.</p></div>
+  <div class="gallery-grid">
+    <article class="gallery-card"><img src="gallery-web-design.jpg" alt="Futuristic web design and responsive website showcase"><div><h3>Web Design & Development</h3><p>Website layouts, interface concepts and responsive design</p></div></article>
+    <article class="gallery-card"><img src="gallery-branding.jpg" alt="Blue neon logo and brand identity presentation"><div><h3>Logo & Brand Identity</h3><p>Logo concepts, stationery and visual identity applications</p></div></article>
+    <article class="gallery-card"><img src="gallery-social-media.jpg" alt="Collection of creative social media graphic designs"><div><h3>Graphic & Social Media Design</h3><p>Social posts, banners and creative visual compositions</p></div></article>
+  </div>
+</section>
+
 <section class="wrap" id="contact"><div class="section-title"><small>Let's work together</small><h2>Get in <span>Touch</span></h2></div><div class="contact"><div class="panel"><h3>Contact Details</h3><p>Email: <a href="mailto:amd955746@gmail.com">amd955746@gmail.com</a></p><p>Phone: <a href="tel:+966542048238">0542048238</a> · <a href="tel:+966566504591">0566504591</a></p><p>Location: Riyadh, Saudi Arabia</p><p>Languages: Urdu · English · Arabic</p></div><div class="panel"><h3>Available for creative & digital work</h3><p>Web development · Graphic design · Logo design · Data entry</p><a class="btn primary" href="https://wa.me/966542048238" target="_blank" rel="noopener">Message on WhatsApp ↗</a></div></div></section>
 </main><footer class="footer">© <span id="year"></span> Muhammad Abbas Khan · Designed with creativity and care</footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('hamb').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
